@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "deploy": true,
-  "request_id": "ahc-20261129-video-chiba-intro-v1",
-  "reason": "Publish the At Home Church Chiba introduction video page (JA/EN) under /message/video/ plus feed entry. HTML placed in Drive PRODUCTION and MD5-verified; both feeds identical with the new entry published.",
-  "verify_path": "/message/video/2026-11-29-at-home-church-chiba-introduction/",
+  "request_id": "ahc-20261130-hebrews-11-1-v1",
+  "reason": "Publish the 2026-11-30 Morning Word on Hebrews 11:1 (JA title: Faith Is Being Certain of What We Do Not See). Canonical daily JSON set to published, paired JA/EN detail pages placed, and canonical/public feed parity (540 entries, identical, new entry first) was prepared and read back in Drive before this request.",
+  "verify_path": "/message/morning/2026-11-30-hebrews-11-1/",
   "firebase_project": "at-home-church-okinawa"
 }
