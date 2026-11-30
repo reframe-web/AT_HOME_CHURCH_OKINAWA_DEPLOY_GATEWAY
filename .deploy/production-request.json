@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "deploy": true,
-  "request_id": "ahc-20261130-video-tokyo-intro-v1",
-  "reason": "Publish the At Home Church Tokyo introduction video page (JA/EN) under /message/video/ plus feed entry. HTML placed in Drive PRODUCTION and MD5-verified; both feeds identical with the new entry published.",
-  "verify_path": "/message/video/2026-11-30-at-home-church-tokyo-introduction/",
+  "request_id": "ahc-20261201-psalm-51-11-v1",
+  "reason": "Publish the 2026-12-01 Morning Word on Psalm 51:11 (JA title: Take Not Your Holy Spirit from Me). Canonical daily JSON set to published, paired JA/EN detail pages placed (orbit scripture label corrected to PSALM 51:11), and canonical/public feed parity (542 entries, identical, new entry first) was prepared and read back in Drive before this request.",
+  "verify_path": "/message/morning/2026-12-01-psalm-51-11/",
   "firebase_project": "at-home-church-okinawa"
 }
