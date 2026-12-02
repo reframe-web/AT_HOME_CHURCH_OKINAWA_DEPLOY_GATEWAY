@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "deploy": true,
-  "request_id": "ahc-20261202-matthew-6-22-23-v1",
-  "reason": "Publish the 2026-12-02 Morning Word on Matthew 6:22-23 (JA title: If Your Eyes Are Good, Your Whole Body Will Be Full of Light). Canonical daily JSON set to published, paired JA/EN detail pages placed (orbit scripture label set to MATTHEW 6:22-23), and canonical/public feed parity (543 entries, identical, new entry first) was prepared and read back in Drive before this request.",
-  "verify_path": "/message/morning/2026-12-02-matthew-6-22-23/",
+  "request_id": "ahc-20261129-worship-praise-v1",
+  "reason": "Publish the 2026-11-29 worship message by guest preacher Pastor Masato Gushiken (Protect and Love the Body of Christ!, Luke 23:50-51) and the praise video Glory, Honor, Power. Canonical JSON records set to published, paired JA/EN detail pages placed for both worship and praise routes, and canonical/public feed parity (545 entries, identical, both new entries read back in Drive as published) was prepared and verified before this request.",
+  "verify_path": "/message/worship/2026-11-29-protect-and-love-the-body-of-christ/",
   "firebase_project": "at-home-church-okinawa"
 }
