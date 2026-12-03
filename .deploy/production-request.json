@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "deploy": true,
-  "request_id": "ahc-20261203-bible-today-reading-v1",
-  "reason": "User-approved JA/EN Bible Today reading-first layout, compact reflection navigation and reduced shared child-page Orbit on mobile. Preserve canonical Scripture and original reflection, history and sharing flows. Three exact source files verified in Drive.",
-  "verify_path": "/bible-today/",
+  "request_id": "ahc-20261203-desktop-jp-hero-v1",
+  "reason": "User approved fixing desktop Japanese Home headline overlapping the ocean photo. Keep word groups inside the text column, adjust desktop sizing only, version the Home CSS URL; no visible text or mobile styles changed.",
+  "verify_path": "/",
   "firebase_project": "at-home-church-okinawa"
 }
