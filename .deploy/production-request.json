@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "deploy": true,
-  "request_id": "ahc-20261203-matthew-10-28-v1",
-  "reason": "Publish the 2026-12-03 Morning Word on Matthew 10:28 (JA title: Fear the One Who Can Destroy Both Soul and Body). Canonical daily JSON set to published, paired JA/EN detail pages placed (orbit scripture label set to MATTHEW 10:28), and canonical/public feed parity (546 entries, identical, new entry first) was prepared and read back in Drive before this request.",
-  "verify_path": "/message/morning/2026-12-03-matthew-10-28/",
+  "request_id": "ahc-20261203-stage2-audited-css-v1",
+  "reason": "Publish the user-approved Stage 2 CSS only: mobile hero wrapping, 12px support text, and narrow-header label wrapping. Verified exact bytes in canonical Drive public/page.css and public/home-light.css. No content or translation edits.",
+  "verify_path": "/en/prayer/",
   "firebase_project": "at-home-church-okinawa"
 }
