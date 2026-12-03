@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "deploy": true,
-  "request_id": "ahc-20261203-desktop-jp-hero-v1",
-  "reason": "User approved fixing desktop Japanese Home headline overlapping the ocean photo. Keep word groups inside the text column, adjust desktop sizing only, version the Home CSS URL; no visible text or mobile styles changed.",
+  "request_id": "ahc-20261203-responsive-light-editorial-v1",
+  "reason": "User approved the combined JA/EN responsive and Light home release. Fix narrow mastheads and desktop Orbit targets, remove forced heading breaks, clarify the Bible Today local link, and reuse approved imagery in the editorial Light layout. Checksum-verified 17 Drive files.",
   "verify_path": "/",
   "firebase_project": "at-home-church-okinawa"
 }
