@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "deploy": true,
-  "request_id": "ahc-20261203-mobile-readability-v1",
-  "reason": "User-approved mobile readability release. Keep the menu accessible while clearing the scrolled brand; reduce mobile headings and group Japanese Home words without changing the text. Canonical Drive CSS and index markup read back.",
-  "verify_path": "/message/morning/2026-12-03-matthew-10-28/",
+  "request_id": "ahc-20261203-bible-today-reading-v1",
+  "reason": "User-approved JA/EN Bible Today reading-first layout, compact reflection navigation and reduced shared child-page Orbit on mobile. Preserve canonical Scripture and original reflection, history and sharing flows. Three exact source files verified in Drive.",
+  "verify_path": "/bible-today/",
   "firebase_project": "at-home-church-okinawa"
 }
