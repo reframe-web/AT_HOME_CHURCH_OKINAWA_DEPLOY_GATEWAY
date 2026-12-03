@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "deploy": true,
-  "request_id": "ahc-20261203-shared-typography-v1",
-  "reason": "User approved publishing the JA/EN typography update after preview and layout QA. Preserve the serif titles and Scripture, align the sans-serif reading and UI roles, preserve existing copy and assets, and deploy six checksum-verified files from Drive.",
-  "verify_path": "/bible-today/",
+  "request_id": "ahc-20261203-globe-type-isolation-v1",
+  "reason": "Correct the Globe Home typography regression reported after the approved JA/EN site typography release. Scope new typography tokens to Light Home, restore Globe Orbit serif styles, and prevent the narrow masthead line from clipping. Preserve the Light and Bible Today treatment. Two checksum-verified homepage files.",
+  "verify_path": "/",
   "firebase_project": "at-home-church-okinawa"
 }
