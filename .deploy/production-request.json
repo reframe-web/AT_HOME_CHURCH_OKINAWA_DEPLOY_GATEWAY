@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "deploy": true,
-  "request_id": "ahc-20261204-proverbs-8-17-v1",
-  "reason": "Publish the 2026-12-04 Morning Word on Proverbs 8:17 (JA title: Those Who Seek Me Find Me). Canonical daily JSON set to published, paired JA/EN detail pages placed (orbit scripture label set to PROVERBS 8:17), and canonical/public feed parity (547 entries, identical, new entry first) was prepared and read back in Drive before this request.",
-  "verify_path": "/message/morning/2026-12-04-proverbs-8-17/",
+  "request_id": "ahc-20261205-1-corinthians-3-1-v1",
+  "reason": "Publish the 2026-12-05 Morning Word on 1 Corinthians 3:1 (JA title: People of the Flesh, People of the Spirit). Canonical daily JSON set to published, paired JA/EN detail pages placed (orbit scripture label set to 1 CORINTHIANS 3:1), and canonical/public feed parity (548 entries, identical, new entry first) was prepared and read back in Drive before this request.",
+  "verify_path": "/message/morning/2026-12-05-1-corinthians-3-1/",
   "firebase_project": "at-home-church-okinawa"
 }
