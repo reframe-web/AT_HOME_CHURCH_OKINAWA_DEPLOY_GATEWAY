@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "deploy": true,
-  "request_id": "ahc-20261205-1-corinthians-3-1-v1",
-  "reason": "Publish the 2026-12-05 Morning Word on 1 Corinthians 3:1 (JA title: People of the Flesh, People of the Spirit). Canonical daily JSON set to published, paired JA/EN detail pages placed (orbit scripture label set to 1 CORINTHIANS 3:1), and canonical/public feed parity (548 entries, identical, new entry first) was prepared and read back in Drive before this request.",
-  "verify_path": "/message/morning/2026-12-05-1-corinthians-3-1/",
+  "request_id": "ahc-20261206-hebrews-12-12-v1",
+  "reason": "Publish the 2026-12-06 Morning Word on Hebrews 12:12 (JA title: Straighten Your Weak Hands and Knees). Canonical daily JSON set to published, paired JA/EN detail pages placed (orbit scripture label set to HEBREWS 12:12), and canonical/public feed parity (549 entries, identical, new entry first) was prepared and read back in Drive before this request.",
+  "verify_path": "/message/morning/2026-12-06-hebrews-12-12/",
   "firebase_project": "at-home-church-okinawa"
 }
