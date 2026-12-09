@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "deploy": true,
-  "request_id": "ahc-20261209-jeremiah-17-9-v1",
-  "reason": "Publish the 2026-12-09 Morning Word (Jeremiah 17:9, JA title: The heart is deceitful above all things and cannot be cured) as a JA/EN pair. Canonical daily JSON, both detail pages and both feeds registered and read back. Per the 2026-12-06 ruling, no paraphrase note is placed on the page.",
-  "verify_path": "/message/morning/2026-12-09-jeremiah-17-9/",
+  "request_id": "ahc-20261210-joshua-1-3-v1",
+  "reason": "Publish the 2026-12-10 Morning Word (Joshua 1:3, JA title: Already given) as a JA/EN pair. Canonical daily JSON, both detail pages and both feeds registered and read back. Per the 2026-12-06 ruling, no paraphrase note is placed on the page.",
+  "verify_path": "/message/morning/2026-12-10-joshua-1-3/",
   "firebase_project": "at-home-church-okinawa"
 }
