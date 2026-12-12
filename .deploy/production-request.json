@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "deploy": true,
-  "request_id": "ahc-20261211-worship-2026-12-06-v1",
-  "reason": "Publish the 2026-12-06 worship message and testimony, Anyone Can Start Again, by Pastor Kaoru Inoue and his wife as a JA/EN pair. Miriam-reviewed Japanese transcript and English reading guide, canonical JSON, both detail pages and both feeds registered and read back. Video Zew6oGbfZG0.",
-  "verify_path": "/message/worship/2026-12-06-anyone-can-start-over/",
+  "request_id": "ahc-20261212-jeremiah-7-23-v1",
+  "reason": "Publish the 2026-12-12 Morning Word (Jeremiah 7:23, JA title: Obey My voice) as a JA/EN pair. Canonical daily JSON, both detail pages and both feeds registered and read back. Per the 2026-12-06 ruling, no paraphrase note is placed on the page.",
+  "verify_path": "/message/morning/2026-12-12-jeremiah-7-23/",
   "firebase_project": "at-home-church-okinawa"
 }
