@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "deploy": true,
-  "request_id": "ahc-20261214-1-john-3-8-v1",
-  "reason": "Publish the 2026-12-14 Morning Word (1 John 3:8, JA title: To destroy the works of the devil) as a JA/EN pair. Canonical daily JSON, both detail pages and both feeds registered and read back. Per the 2026-12-06 ruling, no paraphrase note is placed on the page.",
-  "verify_path": "/message/morning/2026-12-14-1-john-3-8/",
+  "request_id": "ahc-20261215-matthew-4-19-v1",
+  "reason": "Publish the 2026-12-15 Morning Word (Matthew 4:19, JA title: I will make you fishers of men) as a JA/EN pair. Canonical daily JSON, both detail pages and both feeds registered and read back. Per the 2026-12-06 ruling, no paraphrase note is placed on the page.",
+  "verify_path": "/message/morning/2026-12-15-matthew-4-19/",
   "firebase_project": "at-home-church-okinawa"
 }
