@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "deploy": true,
-  "request_id": "ahc-20261228-isaiah-1-18-v1",
-  "reason": "Publish the 2026-12-28 Morning Word (Isaiah 1:18, JA title: Though Your Sins Are Like Scarlet) as a JA/EN pair. This manuscript was posted on 2026-12-28 but the publishing turn was interrupted before any work ran; it is being published now, one day late, at the user's renewed instruction. Canonical daily JSON, both detail pages and both feeds registered and read back. Per the 2026-12-06 ruling, no paraphrase note is placed on the page.",
-  "verify_path": "/message/morning/2026-12-28-isaiah-1-18/",
+  "request_id": "ahc-20261229-proverbs-15-28-v1",
+  "reason": "Publish the 2026-12-29 Morning Word (Proverbs 15:28, JA title: The Heart of the Righteous Ponders How to Answer) as a JA/EN pair. This run also carries the 2026-12-28 Morning Word (Isaiah 1:18): its earlier request ahc-20261228-isaiah-1-18-v1 ran as Run #174 and FAILED in the deploy job (Chromium gate skipped), so nothing from that run went live. Both days are now fully registered in the canonical Drive (daily JSONs, JA/EN detail pages) and both feeds hold 574 entries, byte-identical, read back and verified. Per the 2026-12-06 ruling, no paraphrase note is placed on the pages.",
+  "verify_path": "/message/morning/2026-12-29-proverbs-15-28/",
   "firebase_project": "at-home-church-okinawa"
 }
