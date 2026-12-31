@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "deploy": true,
-  "request_id": "ahc-20261230-job-8-7-v1",
-  "reason": "Publish the 2026-12-30 Morning Word (Job 8:7, JA title: Though Your Beginning Is Small, Your End Will Be Great) as a JA/EN pair. Canonical daily JSON, both detail pages and both feeds (575 entries, byte-identical) are registered and read back. The manuscript verse matches the Shinkaiyaku 3rd edition exactly, but the 2017 text is unverified, so it is recorded as user-provided-paraphrase in the source data only; per the 2026-12-06 ruling, no paraphrase note is placed on the page.",
-  "verify_path": "/message/morning/2026-12-30-job-8-7/",
+  "request_id": "ahc-20261231-hebrews-11-2-v1",
+  "reason": "Publish the 2026-12-31 Morning Word (Hebrews 11:2, JA title: Commended for Their Faith), the last morning word of the year, as a JA/EN pair. Canonical daily JSON, both detail pages and both feeds (576 entries, byte-identical) are registered and read back. The manuscript verse matches the Shinkaiyaku 3rd edition except for the omitted trailing period, but the 2017 text is unverified, so it is recorded as user-provided-paraphrase in the source data only; per the 2026-12-06 ruling, no paraphrase note is placed on the page.",
+  "verify_path": "/message/morning/2026-12-31-hebrews-11-2/",
   "firebase_project": "at-home-church-okinawa"
 }
