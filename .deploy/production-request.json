@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "deploy": true,
-  "request_id": "ahc-20270101-luke-8-43-44-v2",
-  "reason": "Typo-fix republication of the 2027-01-01 Morning Word (Luke 8:43-44), at the user's instruction on 2027-01-01 to correct typing mistakes in the manuscript. Fixed in the canonical daily JSON, both detail pages and both feeds (read back byte-identical): 着物ｎふさ -> 着物のふさ, この世町に -> この世に, あたしました -> いたしました, 昔しも -> 昔も, ご主人を読んで -> ご主人を呼んで; the English body line was adjusted accordingly (this town -> into this world). No other wording changed.",
-  "verify_path": "/message/morning/2027-01-01-luke-8-43-44/",
+  "request_id": "ahc-20270102-psalm-88-2-v1",
+  "reason": "Publish the 2027-01-02 Morning Word (Psalm 88:2, JA title: Let My Prayer Come Before You) as a JA/EN pair. Canonical daily JSON, both detail pages and both feeds (578 entries, byte-identical) are registered and read back. The manuscript verse reads mimae where the Shinkaiyaku 3rd edition reads gosen, and the 2017 text is unverified, so it is recorded as user-provided-paraphrase in the source data only; per the 2026-12-06 ruling, no paraphrase note is placed on the page. Typo scan per the 2027-01-01 rule found no clear typing mistakes in this manuscript.",
+  "verify_path": "/message/morning/2027-01-02-psalm-88-2/",
   "firebase_project": "at-home-church-okinawa"
 }
